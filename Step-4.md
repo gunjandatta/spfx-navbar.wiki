@@ -8,6 +8,6 @@ _Note - If Edge is your default browser, then copy the link to IE or Chrome. At 
 
 ## View Page
 
-After the page loads, view the header and footer.
+After the page loads, the "Organization XYZ" custom navbars will be visible at the top and bottom of the test page.
 
 [[https://github.com/gunjandatta/spfx-navbar/blob/master/images/viewNavbars.png|alt=view navbars]]
