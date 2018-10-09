@@ -94,10 +94,7 @@ private renderNavbars() {
     // Render the bottom navbar
     Components.Navbar({
       brand: "Organization XYZ",
-      el: this._footer.domElement,
-      searchBox: {
-        placeholder: "My Custom Search"
-      }
+      el: this._footer.domElement
     });
   }
 }
