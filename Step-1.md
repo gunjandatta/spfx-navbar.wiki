@@ -25,23 +25,4 @@ We will only need to install the libraries under the "dependencies" property of 
 npm i --save gd-sprest-bs
 ```
 
-## [Update the SPFx Configuration](https://gunjandatta.github.io/extras/bs/spfx)
-
-### config/config.json
-
-Update the project configuration to set the gd-sprest and gd-sprest-bs library external library references, similar to the webpack configuration in the previous project. Since the gd-sprest-bs already contains the gd-sprest core library, we'll point both paths to the same file.
-
-```
-"externals": {
-  "gd-sprest": {
-    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
-    "globalName": "$REST"
-  },
-  "gd-sprest-bs": {
-    "path": "node_modules/gd-sprest-bs/dist/gd-sprest-bs.min.js",
-    "globalName": "$REST"
-  }
-}
-```
-
 ### [[Next Step|Step 2]]
