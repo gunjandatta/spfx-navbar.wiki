@@ -21,9 +21,11 @@ Update the project configuration to set the gd-sprest and gd-sprest-bs library e
 }
 ```
 
-## config/serve.json
+## Test Page
 
-Create a test page in your site, and update the serve configuration with the link to your test page.
+Create a test page in your SharePoint Online site, and update the serve configuration with the link to your test page.
+
+### config/serve.json
 
 ```
 "serveConfigurations": {
